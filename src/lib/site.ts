@@ -25,7 +25,7 @@ export const APP_DESCRIPTION =
 export const APK_URL = "/trainlog.apk";
 export const APP_VERSION = "1.0.0";
 /** Size shown on the install step, e.g. "12". Leave empty to hide it. */
-export const APK_SIZE_MB = "";
+export const APK_SIZE_MB = "4.6";
 export const MIN_ANDROID = "Android 7.0+";
 
 export type LogSet = {
