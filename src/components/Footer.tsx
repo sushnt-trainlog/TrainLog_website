@@ -16,6 +16,9 @@ export default function Footer() {
           <a href="/terms" className={styles.link}>
             TERMS
           </a>
+          <a href="/delete-account" className={styles.link}>
+            DELETE ACCOUNT
+          </a>
           <a href={PORTFOLIO_URL} className={styles.link}>
             SUSHNT.DEV ↗
           </a>

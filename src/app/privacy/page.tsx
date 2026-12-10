@@ -67,13 +67,18 @@ export default function Privacy() {
       <p>A few services process data on TrainLog&apos;s behalf, only to provide the app:</p>
       <ul>
         <li>
-          <strong>Google Firebase</strong>: sign-in (Authentication) and crash reports (Crashlytics).
+          <strong>Google Firebase</strong>: sign-in (Authentication), crash reports (Crashlytics), and sending test
+          versions of the app to beta testers (App Distribution).
         </li>
         <li>
           <strong>Railway</strong>: hosts the server and the database where your account data is stored.
         </li>
         <li>
-          <strong>Resend</strong>: delivers your feedback messages to the author&apos;s inbox.
+          <strong>GitHub</strong>: stores encrypted nightly backups of the database for up to 30 days.
+        </li>
+        <li>
+          <strong>Resend, Discord and Telegram</strong>: deliver your feedback messages, with your account email and
+          (unless you untick the box) app version and phone model, to the author by email or a private chat.
         </li>
       </ul>
       <p>
@@ -85,8 +90,8 @@ export default function Privacy() {
       <p>
         Your data is kept for as long as you have an account. When you delete your account, everything you logged is
         removed from the database straight away and your sign-in is deleted from Firebase. Crash reports are kept by
-        Firebase for up to 90 days, and copies may remain in the hosting provider&apos;s backups for a short time
-        before they&apos;re overwritten.
+        Firebase for up to 90 days, encrypted database backups for up to 30 days, and feedback messages already
+        delivered to the author by email or chat are deleted within 30 days.
       </p>
 
       <h2>Your choices</h2>
@@ -97,6 +102,7 @@ export default function Privacy() {
         </li>
         <li>
           <strong>Delete everything</strong> from Profile → Account → Delete account. This can&apos;t be undone.
+          No longer have the app? See <a href="/delete-account">how to delete your account</a>.
         </li>
         <li>
           <strong>Get a copy</strong> of your data, or ask anything about it, using the contact details below.

@@ -13,7 +13,7 @@ export const AUTHOR = "Sushant Pulipati";
  */
 export const CONTACT_EMAIL = "";
 /** The date the privacy policy and terms last changed (shown on both pages). */
-export const LEGAL_UPDATED = "26 October 2026";
+export const LEGAL_UPDATED = "10 December 2026";
 /** Other places the author is on the web - tells search engines and AI it's the same person. */
 export const AUTHOR_LINKS = ["https://sushnt.dev", "https://github.com/SushantPulipati05", "https://x.com/sushantpulipat"];
 
